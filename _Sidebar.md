@@ -6,7 +6,7 @@
 - [[Configuration]]
 
 ##  Usage
-- [[Connecting to the Database]]
+- [[Working with MongoDB]]
 - [[Executing Queries]]
 - [[Inserting, Updating & Deleting Data]]
 - [[Mapping Results]]
