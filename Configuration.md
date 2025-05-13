@@ -17,8 +17,8 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
-        .target("books")
-        .use("library")
+        .target("collection_name")
+        .use("database_name")
         .build();
 
   List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
@@ -29,3 +29,168 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 
 
 ```
+
+## MySQL Setup
+* Configure the MySQL connection using the connection manager.
+* Query the users table within the laravel database.
+* Display the results.
+
+```java
+   DBConnectionManager connectionManager = new DBConnectionManager.ConnectionBuilder()
+        .withUrl("your_connection_url")
+        .withUsername("your_username")
+        .withPassword("your_password")
+        .withDb(DBType.MYSQL)
+        .buildConnection();
+
+   DBConnector connector = connectionManager.getConnector();
+   EventManager eventManager = connectionManager.getEventManager();
+
+   DBQueryBuilder builder = connectionManager.getQueryBuilder();
+   DBQueryHandler handler = builder
+        .target("mysql_query")
+        .build();
+
+  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+
+  for (Map<String, Object> row : rows1) {
+     System.out.println(row);
+  }
+
+
+```
+
+## PostgreSQL Setup
+* Configure the PostgreSQL connection using the connection manager.
+* Query the books table within the library database.
+* Display the results.
+
+```java
+   DBConnectionManager connectionManager = new DBConnectionManager.ConnectionBuilder()
+        .withUrl("your_connection_url")
+        .withUsername("your_username")
+        .withPassword("your_password")
+        .withDb(DBType.POSTGRESQL)
+        .buildConnection();
+
+   DBConnector connector = connectionManager.getConnector();
+   EventManager eventManager = connectionManager.getEventManager();
+
+   DBQueryBuilder builder = connectionManager.getQueryBuilder();
+   DBQueryHandler handler = builder
+        .target("postgresql_query")
+        .build();
+
+  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+
+  for (Map<String, Object> row : rows1) {
+     System.out.println(row);
+  }
+
+
+```
+
+SQLite Setup
+For SQLite, the setup is similar, but with a file-based database.
+
+Example SQLite Setup:
+
+```java
+   DBConnectionManager connectionManager = new DBConnectionManager.ConnectionBuilder()
+        .withUrl("jdbc:sqlite:/path/to/your/database.db")
+        .withDb(DBType.SQLITE)
+        .buildConnection();
+
+   DBConnector connector = connectionManager.getConnector();
+   EventManager eventManager = connectionManager.getEventManager();
+
+   DBQueryBuilder builder = connectionManager.getQueryBuilder();
+   DBQueryHandler handler = builder
+        .target("sqlite_query")
+        .build();
+
+  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+
+  for (Map<String, Object> row : rows1) {
+     System.out.println(row);
+  }
+
+
+```
+
+## SQL Server Setup
+* Configure the SQL Server connection using the connection manager.
+* Query the books table within the library database.
+* Display the results.
+
+Example SQL Server Setup:
+
+```java
+   DBConnectionManager connectionManager = new DBConnectionManager.ConnectionBuilder()
+        .withUrl("your_connection_url")
+        .withUsername("your_username")
+        .withPassword("your_password")
+        .withDb(DBType.SQLSERVER)
+        .buildConnection();
+
+   DBConnector connector = connectionManager.getConnector();
+   EventManager eventManager = connectionManager.getEventManager();
+
+   DBQueryBuilder builder = connectionManager.getQueryBuilder();
+   DBQueryHandler handler = builder
+        .target("sqlserver_query")
+        .build();
+
+  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+
+  for (Map<String, Object> row : rows1) {
+     System.out.println(row);
+  }
+
+
+```
+
+
+## Oracle Setup
+
+* Configure the Oracle connection using the connection manager.
+* Query the books table within the library database.
+* Display the results.
+
+```java
+   DBConnectionManager connectionManager = new DBConnectionManager.ConnectionBuilder()
+        .withUrl("your_connection_url")
+        .withUsername("your_username")
+        .withPassword("your_password")
+        .withDb(DBType.ORACLE)
+        .buildConnection();
+
+   DBConnector connector = connectionManager.getConnector();
+   EventManager eventManager = connectionManager.getEventManager();
+
+   DBQueryBuilder builder = connectionManager.getQueryBuilder();
+   DBQueryHandler handler = builder
+        .target("oraclesql_query")
+        .build();
+
+  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+
+  for (Map<String, Object> row : rows1) {
+     System.out.println(row);
+  }
+
+
+```
+
+
+
+Summary
+In each setup, you:
+
+* Configure the database connection using DBConnectionManager.
+* Build a query handler with the DBQueryBuilder.
+* Retrieve and display the entries using DBQueryHandler.
+
+Make sure to replace the placeholders for your database connection details (like username, password, and database URL) with your actual database credentials. Each database type (MongoDB, MySQL, PostgreSQL, SQLite, SQL Server, Oracle) follows a similar structure, but with specific configurations related to that database.
+
+Let me know if you need any further details or modifications!
