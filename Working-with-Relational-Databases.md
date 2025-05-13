@@ -97,7 +97,6 @@ System.out.println("Available fields: " + fieldNames);
 ```
 
 ## Notes
-* The id column must be present for update and delete operations.
 * All query execution passes through an event manager for handling success or failure events.
 * The use("database_name") method is optional.
 
