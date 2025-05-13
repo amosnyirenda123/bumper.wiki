@@ -7,7 +7,7 @@
 
 ##  Usage
 - [[Working with MongoDB]]
-- [[Executing Queries]]
+- [[Working with Relational Databases]]
 - [[Inserting, Updating & Deleting Data]]
 - [[Mapping Results]]
 - [[Using the QueryBuilder]]
