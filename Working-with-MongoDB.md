@@ -34,7 +34,7 @@ DBQueryHandler handler = builder
 ```java
 Document book1 = new Document("author", "George Orwell").append("title", "1984");
 Document book2 = new Document("author", "J.K. Rowling").append("title", "Harry Potter");
-handler.insert(book1, book2);
+boolean inserted = handler.insert(book1, book2);
 ```
 
 ### Method 2
