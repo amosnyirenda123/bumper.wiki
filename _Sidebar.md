@@ -8,9 +8,6 @@
 ##  Usage
 - [[Working with MongoDB]]
 - [[Working with Relational Databases]]
-- [[Inserting, Updating & Deleting Data]]
-- [[Mapping Results]]
-- [[Using the QueryBuilder]]
 
 ##  Features
 - [[Event System (Observer Pattern)]]
