@@ -1,5 +1,5 @@
 # Getting Started
-Welcome to the Bumper! This tool allows you to connect to multiple types of databases including MongoDB, MySQL, PostgreSQL, and more. With this, you can execute queries and retrieve data seamlessly across different database systems.
+**Bumper** allows you to connect to multiple types of databases including MongoDB, MySQL, PostgreSQL, and more. With this, you can execute queries and retrieve data seamlessly across different database systems.
 
 ## Prerequisites
 Before you begin, make sure you have:
