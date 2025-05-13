@@ -4,7 +4,8 @@ This page explains how to perform basic CRUD operations on a books table using t
 
 ## Table Schema
 Make sure the following table exists in your relational database:
-**NB: Adapt this code to match the relational database you are using**
+**NB: Adapt this code to match the relational database you are using.**
+
 _For databases like PostgreSQL or SQLite, adjust AUTO_INCREMENT to SERIAL or AUTOINCREMENT respectively._
 ```sql
 CREATE TABLE books (
