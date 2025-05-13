@@ -1,5 +1,3 @@
-# Working with Relational Databases
-
 This page explains how to perform basic CRUD operations on a books table using the shared database interface. The operations are demonstrated on common relational databases such as MySQL, PostgreSQL, SQLite, Oracle, and SQL Server.
 
 ## Table Schema
