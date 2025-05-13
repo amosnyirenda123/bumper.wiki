@@ -22,14 +22,6 @@ This guide demonstrates how to set up the minimal structure for connecting to di
         .buildHandler()
         .withConnector(connector)
         .withEventManager(eventManager);
-
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
-
 ```
 
 ## MySQL Setup
@@ -54,13 +46,6 @@ This guide demonstrates how to set up the minimal structure for connecting to di
         .buildHandler();
         .withConnector(connector)
         .withEventManager(eventManager);
-
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
 
 ```
 
@@ -87,13 +72,6 @@ This guide demonstrates how to set up the minimal structure for connecting to di
         .withConnector(connector)
         .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
-
 ```
 
 ## SQLite Setup
@@ -116,13 +94,6 @@ Example SQLite Setup:
         .buildHandler();
         .withConnector(connector)
         .withEventManager(eventManager);
-
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
 
 ```
 
@@ -151,13 +122,6 @@ Example SQL Server Setup:
         .withConnector(connector)
         .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
-
 ```
 
 
@@ -184,13 +148,6 @@ Example SQL Server Setup:
         .buildHandler();
         .withConnector(connector)
         .withEventManager(eventManager);
-
-  List<Map<String, Object>> rows1 = handler.getEntries();
-
-  for (Map<String, Object> row : rows1) {
-     System.out.println(row);
-  }
-
 
 ```
 
