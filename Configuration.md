@@ -19,9 +19,11 @@ This guide demonstrates how to set up the minimal structure for connecting to di
    DBQueryHandler handler = builder
         .target("collection_name")
         .use("database_name")
-        .build();
+        .buildHandler()
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
@@ -49,9 +51,11 @@ This guide demonstrates how to set up the minimal structure for connecting to di
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
         .target("mysql_query")
-        .build();
+        .buildHandler();
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
@@ -79,9 +83,11 @@ This guide demonstrates how to set up the minimal structure for connecting to di
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
         .target("postgresql_query")
-        .build();
+        .buildHandler();
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
@@ -107,9 +113,11 @@ Example SQLite Setup:
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
         .target("sqlite_query")
-        .build();
+        .buildHandler();
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
@@ -139,9 +147,11 @@ Example SQL Server Setup:
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
         .target("sqlserver_query")
-        .build();
+        .buildHandler();
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
@@ -171,9 +181,11 @@ Example SQL Server Setup:
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
         .target("oraclesql_query")
-        .build();
+        .buildHandler();
+        .withConnector(connector)
+        .withEventManager(eventManager);
 
-  List<Map<String, Object>> rows1 = handler.withConnector(connector).withEventManager(eventManager).getEntries();
+  List<Map<String, Object>> rows1 = handler.getEntries();
 
   for (Map<String, Object> row : rows1) {
      System.out.println(row);
