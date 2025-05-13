@@ -2,8 +2,8 @@
 This guide demonstrates how to set up the minimal structure for connecting to different databases (MongoDB, MySQL, PostgreSQL, SQLite, SQL Server, and Oracle) using the DBConnectionManager class. The setup involves configuring the connection manager, building the query handler, and retrieving entries from the database.
 
 ## MongoDB Setup
-* Configure the MongoDB connection using the connection manager.
-* Query the books collection within the library database.
+* Configure the database connection using the connection manager.
+* Query the desired collection within the specified database.
 * Display the results.
 
 ```java
@@ -31,8 +31,8 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 ```
 
 ## MySQL Setup
-* Configure the MySQL connection using the connection manager.
-* Query the users table within the laravel database.
+* Configure the database connection using the connection manager.
+* Query the desired table within the specified database.
 * Display the results.
 
 ```java
@@ -61,8 +61,8 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 ```
 
 ## PostgreSQL Setup
-* Configure the PostgreSQL connection using the connection manager.
-* Query the books table within the library database.
+* Configure the database connection using the connection manager.
+* Query the desired table within the specified database.
 * Display the results.
 
 ```java
@@ -90,7 +90,7 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 
 ```
 
-SQLite Setup
+## SQLite Setup
 For SQLite, the setup is similar, but with a file-based database.
 
 Example SQLite Setup:
@@ -119,8 +119,8 @@ Example SQLite Setup:
 ```
 
 ## SQL Server Setup
-* Configure the SQL Server connection using the connection manager.
-* Query the books table within the library database.
+* Configure the database connection using the connection manager.
+* Query the desired table within the specified database.
 * Display the results.
 
 Example SQL Server Setup:
@@ -153,8 +153,8 @@ Example SQL Server Setup:
 
 ## Oracle Setup
 
-* Configure the Oracle connection using the connection manager.
-* Query the books table within the library database.
+* Configure the database connection using the connection manager.
+* Query the desired table within the specified database.
 * Display the results.
 
 ```java
