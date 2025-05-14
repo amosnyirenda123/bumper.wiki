@@ -42,7 +42,8 @@ This guide demonstrates how to set up the minimal structure for connecting to di
 
    DBQueryBuilder builder = connectionManager.getQueryBuilder();
    DBQueryHandler handler = builder
-        .target("mysql_query")
+        .query("mysql_query")
+        .target("table_name") //Only needed for inserting, updating and deleting
         .buildHandler();
         .withConnector(connector)
         .withEventManager(eventManager);
