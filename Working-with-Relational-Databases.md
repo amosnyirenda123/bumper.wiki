@@ -69,7 +69,7 @@ System.out.println(updated ? "Updated" : "Not Updated");
 
 ```java
 boolean deleted = handler.delete("id", 1);
-System.out.println(updated ? "Deleted" : "Not Deleted");
+System.out.println(deleted ? "Deleted" : "Not Deleted");
 ```
 
 ## Get All Books
